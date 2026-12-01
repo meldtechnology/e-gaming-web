@@ -86,7 +86,7 @@ const LatestProducts = ({operatorType}) => {
               { label: "24 permits", value: 24 },
               { label: "48 permits", value: 48 },
               { label: "60 permits", value: 60 },
-              { label: "78 permits", value: 78 }
+              { label: "80 permits", value: 80 },
             ]}
             wrapperClassName="w-36"
           />
